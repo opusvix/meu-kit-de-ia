@@ -57,8 +57,7 @@ Escolhi a triagem do início da minha semana: verificar e-mails, as contas a pag
 ### Meus Atalhos
 
 Adaptei dois modelos do kit. No Raio-X da Semana, deixei FIXO o formato do resumo e as regras de "não executar nada", e VARIÁVEL a data, o perfil-alvo das vagas e a prioridade da semana. No Analisador de Vaga, o que fica fixo é o que peço de volta (nota, lacunas, destaques, rascunho) e o que muda é a descrição da vaga colada.
-
-text
+```
 ATALHO 1 — Raio-X da Semana
 
 [FIXO — não muda]
@@ -74,8 +73,9 @@ dados sensíveis.
 - Perfil-alvo das vagas: [Analista de Dados / Consultor de BI]
 - Janela de contas: [próximos 7 dias]
 - Prioridade da semana: [ex.: estudar para entrevista / fechar proposta]
-text
 
+````
+````
 ATALHO 2 — Analisador de Vaga (compatibilidade com meu perfil)
 
 [FIXO — não muda]
@@ -89,9 +89,10 @@ Rotule o que é fato da vaga e o que é sugestão sua.
 [VARIÁVEL — troco a cada uso]
 - Meu perfil resumido: [transição para dados; SQL, Power BI, Excel; projetos próprios]
 - Descrição da vaga: [colar aqui]
+````
 
 ## Minha Delegação
-text
+````
 DELEGAÇÃO — "Raio-X da Minha Semana"
 
 OBJETIVO
@@ -131,7 +132,7 @@ CRITÉRIO DE SUCESSO (como sei que ficou bom)
   - Cada vaga vem com título, empresa, local/remoto e 1 linha de "por que combina".
   - Nenhuma ação irreversível foi executada.
   - Zero dado sensível exposto.
-
+````
 Ações que esperam a minha aprovação: responder/enviar/arquivar e-mail · marcar conta como paga ou pagar · responder mensagem ou enviar convite no LinkedIn · candidatar-se a vaga · aceitar termos/cookies · baixar anexos · mudar qualquer configuração. Tudo o que é apenas ler e preparar a IA faz sozinha.
 
 ## O Plano da IA
@@ -147,12 +148,11 @@ Eu conferir o resultado antes de usar.
 
 <img width="682" height="298" alt="image" src="https://github.com/user-attachments/assets/765957b9-0985-41ed-96e5-46c795da52cc" />
 
-
 ## O Resultado
 
 Raio-X da Semana — 27/11/2026 (valores mascarados por privacidade):
 
-text
+````
 📧 E-MAIL — nada exige resposta hoje
   FATO: 4 mensagens recentes (2 não lidas).
   FATO: 1 certificado de um evento de capacitação disponível para baixar.
@@ -179,9 +179,11 @@ text
 
 ⚠️ Nenhuma ação foi executada: a IA preparou; eu decido.
 
+````
+
 <img width="682" height="690" alt="image" src="https://github.com/user-attachments/assets/0779508c-e24a-4022-b654-0eb3d1e5ebac" />
 
 
-Como Foi para Você
+## Como Foi para Você
 
 A triagem que me tomava tempo todo início de semana virou uma leitura de ~2 minutos. O ganho maior não foi a velocidade, e sim a confiança: como a IA só prepara e eu decido, reviso rápido sabendo que nada foi enviado ou pago sem mim. Um detalhe interessante foi que, quando o app de finanças não abriu pelo navegador, a delegação já previa a alternativa de ler o banco local — e a tarefa seguiu mesmo assim.
