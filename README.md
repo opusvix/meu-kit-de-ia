@@ -145,7 +145,8 @@ LinkedIn → ler mensagens sem resposta e buscar vagas de Analista de Dados / BI
 Montar o Raio-X da Semana em 1 página, com FATO e SUGESTÃO separados.
 Eu conferir o resultado antes de usar.
 
-(Cole aqui o print do plano.)
+<img width="682" height="298" alt="image" src="https://github.com/user-attachments/assets/765957b9-0985-41ed-96e5-46c795da52cc" />
+
 
 ## O Resultado
 
@@ -178,7 +179,8 @@ text
 
 ⚠️ Nenhuma ação foi executada: a IA preparou; eu decido.
 
-(Cole aqui o print do resultado.)
+<img width="682" height="690" alt="image" src="https://github.com/user-attachments/assets/0779508c-e24a-4022-b654-0eb3d1e5ebac" />
+
 
 Como Foi para Você
 
